@@ -8,10 +8,10 @@ const noButton = document.getElementById("no");
 const yesButton = document.getElementById("yes");
 const messageText = document.getElementById("message");
 
-noButton.addEventListener("click", rejectLove);
-yesButton.addEventListener("click", acceptLove);
+noButton.addEventListener("click", rejectSorry);
+yesButton.addEventListener("click", acceptSorry);
 
-function rejectLove() {
+function rejectSorry() {
   if (noCount < messages.length) {
     messageText.innerText = messages[ noCount ];
     noCount++;
@@ -23,7 +23,7 @@ function rejectLove() {
   }
 }
 
-function acceptLove() {
+function acceptSorry() {
   document.getElementById("valentine").innerHTML = `
         <img src="https://media1.tenor.com/m/iDwWRqp17EQAAAAd/hug-hugs-and-love.gif" class="gif">
         <div class="question">YAYYYYYY BATI NAA HA! HAHAHAHAHA</div>
