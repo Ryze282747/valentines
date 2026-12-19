@@ -1,0 +1,341 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&display=swap');
+
+:root {
+  --surface: #FFFEF7;
+  --burgundy: #920027;
+  --olive: #42432D;
+  --muted: #A77B7C;
+
+  --surface-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  background-image: url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* MAIN CARD */
+
+.container {
+  background: var(--surface);
+  box-shadow: var(--surface-shadow);
+
+  width: min(92vw, 1100px);
+  min-height: clamp(280px, 32vh, 480px);
+
+  border-radius: clamp(20px, 4vw, 45px);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: clamp(20px, 4vw, 55px);
+  gap: 5px;
+}
+
+/* CHRISTMAS MESSAGE */
+
+.message {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+.message h1 {
+  font-family: 'Bodoni Moda', serif;
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+  text-transform: uppercase;
+}
+
+.message h1 span {
+  display: block;
+  white-space: nowrap;
+}
+
+.merry {
+  color: var(--burgundy);
+  font-size: clamp(2.5rem, 9vw, 6rem);
+  text-align: center;
+}
+
+.christmas {
+  color: var(--olive);
+  font-size: clamp(2.3rem, 8.2vw, 5.5rem);
+  text-align: center;
+}
+
+.message p {
+  font-family: 'Bodoni Moda', serif;
+  color: var(--muted);
+
+  font-size: clamp(7px, 1.1vw, 12px);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+
+  text-align: center;
+  margin-top: 14px;
+  white-space: nowrap;
+}
+
+/* GIFT TREE */
+
+.tree {
+  width: 25%;
+  max-width: 260px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 3px;
+}
+
+.tree img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* INDIVIDUAL GIFT SIZES */
+
+.star {
+  width: 27%;
+}
+
+.red {
+  width: 39%;
+}
+
+.green {
+  width: 59%;
+}
+
+.purple {
+  width: 77%;
+}
+
+.blue {
+  width: 100%;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 15px;
+    background-attachment: scroll;
+  }
+
+  .container {
+    width: 100%;
+    min-height: unset;
+
+    padding: 30px 16px;
+    gap: 0;
+
+    border-radius: 25px;
+  }
+
+  .message {
+    flex: 1;
+    align-items: center;
+  }
+
+  .merry {
+    font-size: clamp(2rem, 10vw, 4rem);
+  }
+
+  .christmas {
+    font-size: clamp(1.8rem, 9vw, 3.6rem);
+  }
+
+  .message p {
+    font-size: clamp(6px, 1.4vw, 9px);
+    letter-spacing: 0.1em;
+    margin-top: 12px;
+  }
+
+  .tree {
+    width: 27%;
+    max-width: 200px;
+    gap: 3px;
+  }
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 360px) {
+
+  .container {
+    padding: 22px 10px;
+    gap: 0;
+  }
+
+  .merry {
+    font-size: 1.9rem;
+  }
+
+  .christmas {
+    font-size: 1.65rem;
+  }
+
+  .tree {
+    width: 28%;
+    gap: 2px;
+  }
+
+  .message p {
+    font-size: 6px;
+    letter-spacing: 0.05em;
+  }
+
+}
+
+/* LANDSCAPE */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    min-height: 85vh;
+    padding: 20px 35px;
+  }
+
+  .tree {
+    max-width: 180px;
+    gap: 3px;
+  }
+
+}
+
+/* ANIMATIONS */
+
+.message h1 span,
+.message p {
+  opacity: 0;
+  animation: reveal 0.8s ease forwards;
+}
+
+.message h1 span {
+  animation-delay: 0.2s;
+}
+
+.message p {
+  animation-delay: 0.4s;
+}
+
+/* GIFTS */
+.star {
+  opacity: 0;
+  animation:
+    reveal 0.8s ease forwards,
+    heartbeat 1s ease-in-out infinite;
+  animation-delay: 0.4s;
+}
+
+.gift {
+  opacity: 0;
+  animation:
+    reveal 0.8s ease forwards,
+    heartbeat 1s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.red {
+  animation-delay: 0.4s;
+}
+
+.green {
+  animation-delay: 0.4s;
+}
+
+.purple {
+  animation-delay: 0.4s;
+}
+
+.blue {
+  animation-delay: 0.4s;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  15% {
+    transform: scale(1.1);
+  }
+
+  35% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message h1 span,
+  .message p,
+  .star,
+  .gift {
+    opacity: 1;
+    animation: none;
+  }
+
+  .gift img {
+    animation: none;
+  }
+}

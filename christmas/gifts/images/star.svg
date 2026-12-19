@@ -1,0 +1,89 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="7 6 86 84"
+     width="400"
+     height="400">
+
+  <defs>
+    <linearGradient id="starGold" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fff0a0"/>
+      <stop offset="35%" stop-color="#ffce42"/>
+      <stop offset="70%" stop-color="#efa91d"/>
+      <stop offset="100%" stop-color="#b96b16"/>
+    </linearGradient>
+
+    <linearGradient id="starHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7c5"/>
+      <stop offset="100%" stop-color="#f5b92d"/>
+    </linearGradient>
+  </defs>
+
+  <path d="
+    M50 7
+    L62 35
+    L92 38
+    L69 58
+    L76 89
+    L50 73
+    L24 89
+    L31 58
+    L8 38
+    L38 35
+    Z"
+    fill="#3d3023"
+    stroke="#29231d"
+    stroke-width="3.5"
+    stroke-linejoin="round"/>
+
+  <path d="
+    M50 12
+    L61 37
+    L87 40
+    L67 58
+    L73 83
+    L50 69
+    L27 83
+    L33 58
+    L13 40
+    L39 37
+    Z"
+    fill="url(#starGold)"
+    stroke="#8c591d"
+    stroke-width="2"
+    stroke-linejoin="round"/>
+
+  <path d="
+    M50 19
+    L59 40
+    L80 42
+    L64 57
+    L69 77
+    L50 65
+    L31 77
+    L36 57
+    L20 42
+    L41 40
+    Z"
+    fill="url(#starHighlight)"
+    opacity=".55"/>
+
+  <path d="
+    M50 23
+    L56 41
+    L74 42
+    L60 54
+    L64 71
+    L50 62
+    L36 71
+    L40 54
+    L26 42
+    L44 41
+    Z"
+    fill="#ffe58a"
+    opacity=".35"/>
+
+  <path d="M43 27 L49 17 L53 34 L45 35Z"
+        fill="#fff6ce"
+        opacity=".65"/>
+
+</svg>

@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="6 25 228 160"
+     width="480"
+     height="337">
+
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5eaff"/>
+      <stop offset=".45" stop-color="#319dcc"/>
+      <stop offset="1" stop-color="#075b91"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff0a9"/>
+      <stop offset=".35" stop-color="#f6b66d"/>
+      <stop offset=".7" stop-color="#c87542"/>
+      <stop offset="1" stop-color="#8d422d"/>
+    </linearGradient>
+
+    <linearGradient id="bow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0b0"/>
+      <stop offset=".35" stop-color="#ffc27d"/>
+      <stop offset=".7" stop-color="#e58a54"/>
+      <stop offset="1" stop-color="#a94f35"/>
+    </linearGradient>
+
+    <linearGradient id="stand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe7a0"/>
+      <stop offset=".35" stop-color="#e99a5b"/>
+      <stop offset=".7" stop-color="#b75c3d"/>
+      <stop offset="1" stop-color="#7e392b"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9945d"/>
+      <stop offset=".5" stop-color="#ffe2a0"/>
+      <stop offset="1" stop-color="#c76c45"/>
+    </linearGradient>
+
+    <clipPath id="boxClip">
+      <rect x="10" y="28" width="220" height="113" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Gift box -->
+  <rect x="10" y="28" width="220" height="113" rx="12"
+        fill="url(#blue)" stroke="#173f4d" stroke-width="2.5"/>
+
+  <rect x="14" y="32" width="212" height="105" rx="9"
+        fill="none" stroke="#8bdafa" stroke-width="1.5"/>
+
+  <!-- Snow decorations -->
+  <g clip-path="url(#boxClip)" fill="#d8f7ff">
+    <circle cx="28" cy="45" r="3"/>
+    <circle cx="52" cy="61" r="4"/>
+    <circle cx="77" cy="43" r="2.5"/>
+    <circle cx="95" cy="58" r="3"/>
+    <circle cx="145" cy="45" r="3"/>
+    <circle cx="172" cy="58" r="4"/>
+    <circle cx="205" cy="43" r="3"/>
+    <circle cx="217" cy="67" r="2.5"/>
+    <circle cx="30" cy="115" r="3"/>
+    <circle cx="57" cy="128" r="2"/>
+    <circle cx="91" cy="119" r="3"/>
+    <circle cx="151" cy="119" r="3"/>
+    <circle cx="183" cy="130" r="3"/>
+    <circle cx="211" cy="112" r="4"/>
+    <circle cx="43" cy="83" r="2"/>
+    <circle cx="196" cy="91" r="2.5"/>
+  </g>
+
+  <!-- Vertical ribbon -->
+  <rect x="107" y="29" width="26" height="111"
+        fill="url(#ribbon)" stroke="#8e4b37" stroke-width="1.5"/>
+
+  <path d="M111 31 V139" stroke="#ffe5a6" stroke-width="2" opacity=".7"/>
+  <path d="M129 31 V139" stroke="#a85a3d" stroke-width="1" opacity=".6"/>
+
+  <!-- Horizontal ribbon -->
+  <rect x="11" y="74" width="218" height="22"
+        fill="url(#ribbon)" stroke="#965039" stroke-width="1.5"/>
+
+  <path d="M14 78 H226" stroke="#ffe8b2" stroke-width="2" opacity=".7"/>
+  <path d="M14 92 H226" stroke="#a95d40" stroke-width="1" opacity=".5"/>
+
+  <!-- Left bow loop -->
+  <path d="
+    M119 85
+    C105 75 91 53 76 48
+    C64 44 57 51 59 64
+    C61 77 77 86 96 91
+    C105 94 114 92 119 85 Z"
+    fill="url(#bow)" stroke="#573b31" stroke-width="2.5"
+    stroke-linejoin="round"/>
+
+  <path d="
+    M112 82
+    C100 72 87 57 76 57
+    C69 57 68 64 74 71
+    C82 80 98 86 112 88"
+    fill="none" stroke="#ffe3a1" stroke-width="2.5"
+    stroke-linecap="round"/>
+
+  <!-- Right bow loop -->
+  <path d="
+    M121 85
+    C135 75 149 53 164 48
+    C176 44 183 51 181 64
+    C179 77 163 86 144 91
+    C135 94 126 92 121 85 Z"
+    fill="url(#bow)" stroke="#573b31" stroke-width="2.5"
+    stroke-linejoin="round"/>
+
+  <path d="
+    M128 82
+    C140 72 153 57 164 57
+    C171 57 172 64 166 71
+    C158 80 142 86 128 88"
+    fill="none" stroke="#ffe3a1" stroke-width="2.5"
+    stroke-linecap="round"/>
+
+  <!-- Left ribbon tail -->
+  <path d="
+    M112 89
+    L102 103
+    L87 122
+    L78 119
+    L76 132
+    L91 135
+    L119 99
+    Z"
+    fill="url(#bow)" stroke="#573b31" stroke-width="2.5"
+    stroke-linejoin="round"/>
+
+  <path d="M108 96 L88 126" stroke="#ffe2a2"
+        stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Right ribbon tail -->
+  <path d="
+    M128 89
+    L138 103
+    L153 122
+    L162 119
+    L164 132
+    L149 135
+    L121 99
+    Z"
+    fill="url(#bow)" stroke="#573b31" stroke-width="2.5"
+    stroke-linejoin="round"/>
+
+  <path d="M132 96 L152 126" stroke="#ffe2a2"
+        stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Center bow knot -->
+  <ellipse cx="120" cy="86" rx="8.5" ry="12"
+           fill="url(#bow)" stroke="#573b31" stroke-width="2.5"/>
+
+  <ellipse cx="117.5" cy="82" rx="2.5" ry="4"
+           fill="#fff0c0" opacity=".8"/>
+
+  <!-- Stand neck -->
+  <path d="
+    M109 139
+    C109 145 110 151 108 158
+    L132 158
+    C130 151 131 145 131 139
+    Z"
+    fill="url(#stand)" stroke="#663c2d" stroke-width="2.5"/>
+
+  <path d="M114 143 C114 149 114 153 113 157"
+        stroke="#ffe0a0" stroke-width="2" opacity=".8"
+        fill="none"/>
+
+  <path d="M127 143 C127 149 127 153 128 157"
+        stroke="#8c452f" stroke-width="1.5" opacity=".7"
+        fill="none"/>
+
+  <!-- Smooth transition into stand base -->
+  <path d="
+    M108 155
+    C103 160 91 162 84 167
+    C77 172 82 179 91 181
+    C108 185 132 185 149 181
+    C158 179 163 172 156 167
+    C149 162 137 160 132 155
+    Z"
+    fill="url(#stand)" stroke="#663c2d" stroke-width="2.5"
+    stroke-linejoin="round"/>
+
+  <!-- Base highlight -->
+  <path d="
+    M91 169
+    C104 163 136 163 149 169
+    C155 172 153 176 146 178
+    C132 182 108 182 94 178
+    C87 176 85 172 91 169 Z"
+    fill="url(#gold)" stroke="#a75c3c" stroke-width="1.5"/>
+
+  <path d="M91 173 C105 179 135 179 149 173"
+        fill="none" stroke="#ffe9ac" stroke-width="2"
+        stroke-linecap="round" opacity=".85"/>
+
+  <ellipse cx="120" cy="180" rx="34" ry="3"
+           fill="#7e3e2e" opacity=".5"/>
+
+</svg>

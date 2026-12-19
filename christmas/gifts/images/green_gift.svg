@@ -1,0 +1,125 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="4 7 152 86"
+     width="480"
+     height="272">
+
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a6e9a0"/>
+      <stop offset="25%" stop-color="#55bd70"/>
+      <stop offset="65%" stop-color="#218d50"/>
+      <stop offset="100%" stop-color="#07552f"/>
+    </linearGradient>
+
+    <linearGradient id="stripe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d8ffe0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#b6eac1"/>
+    </linearGradient>
+
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="giftClip">
+      <path d="
+        M17 10
+        Q13 10 11 15
+        L7 68
+        Q6 77 15 79
+        L140 90
+        Q148 90 150 82
+        L153 26
+        Q154 18 146 17
+        L20 10
+        Q18 10 17 10Z"/>
+    </clipPath>
+  </defs>
+
+  <path d="
+    M17 10
+    Q13 10 11 15
+    L7 68
+    Q6 77 15 79
+    L140 90
+    Q148 90 150 82
+    L153 26
+    Q154 18 146 17
+    L20 10
+    Q18 10 17 10Z"
+    fill="#173c29"
+    stroke="#172b20"
+    stroke-width="3"/>
+
+  <path d="
+    M17 13
+    Q14 13 13 17
+    L10 68
+    Q9 74 16 76
+    L140 86
+    Q146 87 147 80
+    L150 27
+    Q151 21 145 20
+    L20 13Z"
+    fill="url(#green)"
+    stroke="#16472d"
+    stroke-width="1.5"/>
+
+  <g clip-path="url(#giftClip)"
+     fill="none"
+     stroke="url(#stripe)"
+     stroke-width="5"
+     opacity=".85">
+
+    <path d="M-10 85 L48 -10"/>
+    <path d="M12 95 L70 -5"/>
+    <path d="M36 100 L94 -5"/>
+    <path d="M61 105 L119 0"/>
+    <path d="M85 110 L143 5"/>
+    <path d="M110 115 L168 10"/>
+    <path d="M135 120 L193 15"/>
+
+  </g>
+
+  <path d="
+    M17 13
+    Q14 13 13 17
+    L10 40
+    Q45 34 77 40
+    Q110 45 150 27
+    L150 27
+    Q151 21 145 20
+    L20 13Z"
+    fill="url(#shine)"
+    opacity=".6"/>
+
+  <g fill="#ffffff" opacity=".85">
+    <circle cx="29" cy="25" r="2.2"/>
+    <circle cx="48" cy="18" r="2"/>
+    <circle cx="69" cy="34" r="2.5"/>
+    <circle cx="96" cy="23" r="2"/>
+    <circle cx="125" cy="34" r="2.5"/>
+    <circle cx="22" cy="58" r="2"/>
+    <circle cx="52" cy="65" r="2.5"/>
+    <circle cx="88" cy="56" r="2"/>
+    <circle cx="116" cy="72" r="2.5"/>
+    <circle cx="139" cy="56" r="2"/>
+  </g>
+
+  <g fill="#ffffff" opacity=".65">
+    <circle cx="28" cy="24" r=".8"/>
+    <circle cx="68" cy="33" r=".8"/>
+    <circle cx="124" cy="33" r=".8"/>
+    <circle cx="51" cy="64" r=".8"/>
+    <circle cx="115" cy="71" r=".8"/>
+  </g>
+
+  <path d="M17 76 L140 86"
+        fill="none"
+        stroke="#b5f2c0"
+        stroke-width="1"
+        opacity=".5"/>
+
+</svg>
