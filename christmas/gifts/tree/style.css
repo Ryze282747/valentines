@@ -1,0 +1,739 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&display=swap');
+
+:root {
+  --surface: #FFFDED;
+  --burgundy: #920027;
+  --btn-bg: #421600;
+
+  --surface-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+
+  background-image: url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: clamp(16px, 4vw, 30px);
+
+  position: relative;
+
+  background: transparent;
+  overflow: hidden;
+}
+
+/* Keep background covering the entire viewport */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+  background: var(--surface);
+  box-shadow: var(--surface-shadow);
+
+  width: min(92vw, 680px);
+  min-height: 410px;
+  height: auto;
+
+  border-radius: clamp(22px, 4vw, 40px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  position: relative;
+  overflow: visible;
+
+  padding: 10px 15px 15px;
+
+  margin: auto;
+  flex-shrink: 0;
+}
+
+/* =========================
+   CARD ENTRANCE
+========================= */
+
+@keyframes cardEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   STAR
+========================= */
+
+.star {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  position: relative;
+  z-index: 10;
+}
+
+.star img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  display: block;
+}
+
+/* =========================
+   PHOTO COLLAGE
+========================= */
+
+.memory-collage {
+  position: relative;
+
+  width: min(100%, 330px);
+  height: clamp(245px, 43vw, 300px);
+
+  flex-shrink: 0;
+
+  margin-top: 1px;
+
+  overflow: visible;
+}
+
+/* =========================
+   PHOTO FRAMES
+========================= */
+
+.photo {
+  position: absolute;
+
+  width: 30%;
+  aspect-ratio: 1 / 1;
+
+  background: #35452D;
+
+  padding: 0;
+
+  border: 4px solid #35452D;
+
+  box-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.18);
+
+  overflow: visible;
+
+  opacity: 0;
+
+  will-change: transform, opacity;
+
+  isolation: isolate;
+}
+
+.photo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* =========================
+   TOP PHOTO
+   3 TELEPORT FRAMES
+========================= */
+
+.photo-1 {
+  top: 0;
+  left: 35%;
+
+  z-index: 3;
+
+  animation: teleportTop 1.2s steps(2, end) 0s both;
+}
+
+@keyframes teleportTop {
+  0% {
+    opacity: 0;
+    transform: translate3d(-130vw, -100vh, 0) rotate(-35deg);
+  }
+
+  33% {
+    opacity: 1;
+    transform: translate3d(-85vw, -65vh, 0) rotate(-25deg);
+  }
+
+  66% {
+    transform: translate3d(-40vw, -30vh, 0) rotate(-12deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+/* =========================
+   MIDDLE LEFT
+   3 TELEPORT FRAMES
+========================= */
+
+.photo-2 {
+  top: 32%;
+  left: 19%;
+
+  z-index: 4;
+
+  animation: teleportMiddleLeft 1.2s steps(2, end) 0.2s both;
+}
+
+@keyframes teleportMiddleLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-110vw, 110vh, 0) rotate(-45deg);
+  }
+
+  33% {
+    opacity: 1;
+    transform: translate3d(-75vw, 75vh, 0) rotate(-30deg);
+  }
+
+  66% {
+    transform: translate3d(-35vw, 35vh, 0) rotate(-15deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(8deg);
+  }
+}
+
+/* =========================
+   MIDDLE RIGHT
+   3 TELEPORT FRAMES
+========================= */
+
+.photo-3 {
+  top: 32%;
+  left: 51%;
+
+  z-index: 5;
+
+  animation: teleportMiddleRight 1.2s steps(2, end) 0.1s both;
+}
+
+@keyframes teleportMiddleRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(110vw, 110vh, 0) rotate(45deg);
+  }
+
+  33% {
+    opacity: 1;
+    transform: translate3d(75vw, 75vh, 0) rotate(30deg);
+  }
+
+  66% {
+    transform: translate3d(35vw, 35vh, 0) rotate(15deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+  }
+}
+
+/* =========================
+   BOTTOM LEFT
+   5 TELEPORT FRAMES
+========================= */
+
+.photo-4 {
+  top: 64%;
+  left: 5%;
+
+  z-index: 6;
+
+  animation: teleportBottomLeft 1.4s steps(2, end) 0.5s both;
+}
+
+@keyframes teleportBottomLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-140vw, 110vh, 0) rotate(-50deg);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translate3d(-110vw, 85vh, 0) rotate(-40deg);
+  }
+
+  40% {
+    transform: translate3d(-80vw, 60vh, 0) rotate(-30deg);
+  }
+
+  60% {
+    transform: translate3d(-50vw, 35vh, 0) rotate(-20deg);
+  }
+
+  80% {
+    transform: translate3d(-20vw, 12vh, 0) rotate(-12deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+  }
+}
+
+/* =========================
+   BOTTOM CENTER
+   5 TELEPORT FRAMES
+========================= */
+
+.photo-5 {
+  top: 64%;
+  left: 35%;
+
+  z-index: 7;
+
+  animation: teleportBottomCenter 1.4s steps(2, end) 0.3s both;
+}
+
+@keyframes teleportBottomCenter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 130vh, 0) rotate(45deg);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translate3d(-10vw, 100vh, 0) rotate(35deg);
+  }
+
+  40% {
+    transform: translate3d(8vw, 70vh, 0) rotate(25deg);
+  }
+
+  60% {
+    transform: translate3d(-7vw, 42vh, 0) rotate(15deg);
+  }
+
+  80% {
+    transform: translate3d(5vw, 15vh, 0) rotate(5deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+/* =========================
+   BOTTOM RIGHT
+   5 TELEPORT FRAMES
+========================= */
+
+.photo-6 {
+  top: 64%;
+  left: 65%;
+
+  z-index: 6;
+
+  animation: teleportBottomRight 1.4s steps(2, end) 0.4s both;
+}
+
+@keyframes teleportBottomRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(140vw, 110vh, 0) rotate(50deg);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translate3d(110vw, 85vh, 0) rotate(40deg);
+  }
+
+  40% {
+    transform: translate3d(80vw, 60vh, 0) rotate(30deg);
+  }
+
+  60% {
+    transform: translate3d(50vw, 35vh, 0) rotate(20deg);
+  }
+
+  80% {
+    transform: translate3d(20vw, 12vh, 0) rotate(12deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(8deg);
+  }
+}
+
+/* =========================
+   PHOTO LABELS
+========================= */
+
+.photo-label {
+  position: absolute;
+
+  display: inline-block;
+
+  background: var(--burgundy);
+  color: #FFFDED;
+
+  font-family: Georgia, serif;
+  font-size: clamp(9px, 1.8vw, 12px);
+  font-weight: bold;
+
+  padding: 2px 5px;
+
+  line-height: 1.2;
+
+  white-space: nowrap;
+
+  z-index: 10;
+
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.15);
+
+  opacity: 1;
+}
+
+/* TOP PHOTO LABEL */
+
+.label-1 {
+  top: 55%;
+  left: 78%;
+
+  transform: rotate(1deg);
+}
+
+/* MIDDLE LEFT PHOTO LABEL */
+
+.label-2 {
+  top: 58%;
+  left: -55%;
+
+  transform: rotate(0deg);
+}
+
+/* BOTTOM CENTER PHOTO LABEL */
+
+.label-3 {
+  top: 65%;
+  left: 78%;
+
+  transform: rotate(-2deg);
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-btn {
+  width: 132px;
+  height: 27px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: var(--btn-bg);
+  color: white;
+
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  margin-top: 5px;
+
+  opacity: 0;
+
+  animation:
+    buttonEntrance 0.45s ease-out 1.8s both;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* =========================
+   BUTTON ENTRANCE
+========================= */
+
+@keyframes buttonEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  75% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.back-btn:hover {
+  background: #642400;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 4px 10px rgba(66, 22, 0, 0.2);
+}
+
+.back-btn:active {
+  transform: scale(0.96);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .container {
+    width: min(88vw, 600px);
+  }
+
+  .memory-collage {
+    width: min(100%, 330px);
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 20px 12px;
+    background: transparent;
+  }
+
+  .container {
+    width: min(92vw, 420px);
+
+    min-height: 410px;
+    height: auto;
+
+    padding: 10px 10px 15px;
+
+    border-radius: 28px;
+  }
+
+  .star {
+    width: 42px;
+    height: 42px;
+  }
+
+  .memory-collage {
+    width: 100%;
+    max-width: 330px;
+
+    height: clamp(245px, 72vw, 300px);
+  }
+
+  .photo {
+    border-width: 3px;
+  }
+
+  .back-btn {
+    margin-top: 5px;
+  }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+
+  body {
+    padding: 16px 10px;
+  }
+
+  .container {
+    width: 94vw;
+
+    min-height: 370px;
+
+    padding: 8px 8px 12px;
+
+    border-radius: 24px;
+  }
+
+  .star {
+    width: 38px;
+    height: 38px;
+  }
+
+  .memory-collage {
+    width: 100%;
+    height: 270px;
+  }
+
+  .photo {
+    border-width: 3px;
+  }
+
+  .photo-label {
+    font-size: 9px;
+    padding: 2px 4px;
+  }
+
+  .back-btn {
+    width: 120px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+}
+
+/* =========================
+   LANDSCAPE
+========================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  body {
+    padding: 15px;
+    align-items: center;
+  }
+
+  .container {
+    width: min(88vw, 600px);
+
+    min-height: 0;
+    height: auto;
+
+    padding: 8px 15px 12px;
+  }
+
+  .star {
+    width: 32px;
+    height: 32px;
+  }
+
+  .memory-collage {
+    height: min(65vh, 270px);
+    width: min(70vw, 300px);
+  }
+
+  .back-btn {
+    margin-top: 5px;
+  }
+
+}
+
+/* =========================
+   VERY SHORT SCREENS
+========================= */
+
+@media (max-height: 420px) and (orientation: landscape) {
+
+  body {
+    align-items: flex-start;
+  }
+
+  .container {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}

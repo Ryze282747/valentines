@@ -8,18 +8,17 @@ const gifts = [
   purpleGift, blueGift
 ];
 
-let count = 0;
+function openGift(e) {
+  const id = e.target.id;
 
-function openGift() {
-  count++;
+  switch (id) {
+    case "green-gift":
+      window.location.href = "tree/";
+      break
 
-  if (count == 3) {
-    alert("kalma yang wala pa");
-    count = 0;
-    return;
+    default:
+      alert("Coming soon :)");
   }
-
-  alert("Coming soon :)");
 }
 
 for (let gift of gifts) {
