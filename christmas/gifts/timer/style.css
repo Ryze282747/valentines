@@ -1,0 +1,554 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --surface: #FFFDED;
+
+  --plum: #75446F;
+  --plum-dark: #573252;
+  --plum-muted: #A47A9E;
+
+  --lavender: #F3E9F1;
+  --lavender-border: #E5D5E2;
+
+  --rose: #B98291;
+
+  --surface-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* RESET */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+
+html {
+  width: 100%;
+  min-height: 100%;
+
+  overflow: hidden;
+
+  background-image: url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body {
+  width: 100%;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: clamp(16px, 4vw, 30px);
+
+  position: relative;
+
+  background: transparent;
+
+  overflow: hidden;
+
+  background-image: url("images/stars.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  width: min(92vw, 680px);
+
+  min-height: 410px;
+  height: auto;
+
+  background: var(--surface);
+
+  box-shadow: var(--surface-shadow);
+
+  border-radius: clamp(22px, 4vw, 40px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+
+  padding: 40px 30px;
+
+  margin: auto;
+
+  flex-shrink: 0;
+}
+
+/* RELATIONSHIP CONTENT */
+
+.relationship {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* SUBTITLE */
+
+.relationship-subtitle {
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 3.5px;
+
+  color: var(--plum-muted);
+
+  margin-bottom: 13px;
+}
+
+/* MAIN HEADING */
+
+.relationship-title {
+  font-family: "Bodoni Moda", serif;
+
+  font-size: clamp(32px, 6vw, 48px);
+
+  font-weight: 500;
+
+  line-height: 1.2;
+
+  letter-spacing: -1.5px;
+
+  color: var(--plum-dark);
+}
+
+/* DIVIDER */
+
+.relationship-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+
+  width: 55%;
+
+  margin: 19px 0 15px;
+}
+
+.relationship-divider span:not(.divider-star) {
+  flex: 1;
+
+  height: 1px;
+
+  background: var(--lavender-border);
+}
+
+.divider-star {
+  font-size: 16px;
+
+  color: var(--rose);
+}
+
+/* DESCRIPTION */
+
+.relationship-description {
+  font-family: "Bodoni Moda", serif;
+
+  font-size: clamp(12px, 2vw, 15px);
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  color: var(--plum-muted);
+
+  line-height: 1.6;
+
+  margin-bottom: 30px;
+}
+
+/* COUNTER */
+
+.counter {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* DAYS */
+
+.days-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 22px 35px 20px;
+
+  width: 100%;
+
+  background: var(--lavender);
+
+  border: 1px solid var(--lavender-border);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 5px 15px rgba(87, 50, 82, 0.05);
+}
+
+/* DAYS NUMBER */
+
+.days-number {
+  font-family: "Bodoni Moda", serif;
+
+  font-size: clamp(65px, 12vw, 90px);
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  letter-spacing: -3px;
+
+  color: var(--plum-dark);
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* DAYS LABEL */
+
+.days-label {
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  color: var(--plum-muted);
+
+  margin-top: 12px;
+}
+
+/* COUNTER DIVIDER */
+
+.counter-divider {
+  width: 45%;
+
+  height: 1px;
+
+  background: var(--lavender-border);
+
+  margin: 22px 0;
+}
+
+/* HOURS / MINUTES / SECONDS */
+
+.time-section {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(15px, 5vw, 35px);
+}
+
+/* INDIVIDUAL TIME UNIT */
+
+.time-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 5px;
+}
+
+/* TIME NUMBERS */
+
+.time-number {
+  font-family: "DM Sans", sans-serif;
+
+  font-size: clamp(24px, 5vw, 34px);
+
+  font-weight: 600;
+
+  line-height: 1;
+
+  color: var(--plum-dark);
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* TIME LABELS */
+
+.time-label {
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+
+  color: var(--plum-muted);
+}
+
+/* TIME SEPARATORS */
+
+.time-separator {
+  font-family: "Bodoni Moda", serif;
+
+  font-size: 25px;
+
+  color: var(--rose);
+
+  margin-top: -13px;
+}
+
+/* FOOTER */
+
+.relationship-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 30px;
+}
+
+.relationship-footer p {
+  font-family: "Bodoni Moda", serif;
+
+  font-size: clamp(12px, 2vw, 15px);
+
+  font-style: italic;
+
+  color: var(--plum-muted);
+
+  letter-spacing: 0.3px;
+}
+
+.footer-star {
+  color: var(--rose);
+
+  font-size: 14px;
+}
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .container {
+    width: min(88vw, 600px);
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 20px 12px;
+
+    background: transparent;
+
+    background-image: url("images/stars.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .container {
+    width: min(92vw, 420px);
+
+    min-height: 410px;
+
+    padding: 32px 18px;
+
+    border-radius: 28px;
+  }
+
+  .relationship-title {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .relationship-description {
+    max-width: 270px;
+
+    margin-bottom: 25px;
+  }
+
+  .days-section {
+    padding: 20px 15px;
+  }
+
+  .days-number {
+    font-size: clamp(65px, 18vw, 85px);
+  }
+
+  .time-section {
+    gap: clamp(12px, 4vw, 22px);
+  }
+
+  .time-number {
+    font-size: clamp(23px, 7vw, 30px);
+  }
+
+  .relationship-footer {
+    margin-top: 25px;
+  }
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+
+  body {
+    padding: 16px 10px;
+
+    background-image: url("images/stars.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .container {
+    width: 94vw;
+
+    min-height: 370px;
+
+    padding: 27px 12px;
+
+    border-radius: 24px;
+  }
+
+  .relationship-subtitle {
+    font-size: 9px;
+
+    letter-spacing: 2.5px;
+  }
+
+  .relationship-title {
+    font-size: 30px;
+  }
+
+  .relationship-description {
+    font-size: 12px;
+  }
+
+  .days-section {
+    padding: 18px 10px;
+  }
+
+  .days-number {
+    font-size: 65px;
+  }
+
+  .time-section {
+    gap: 12px;
+  }
+
+  .time-number {
+    font-size: 23px;
+  }
+
+  .time-label {
+    font-size: 8px;
+
+    letter-spacing: 1px;
+  }
+
+}
+
+/* LANDSCAPE */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  body {
+    padding: 15px;
+
+    align-items: center;
+
+    background-image: url("images/stars.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .container {
+    width: min(88vw, 600px);
+
+    min-height: 0;
+
+    height: auto;
+
+    padding: 20px 25px;
+  }
+
+  .relationship-subtitle {
+    margin-bottom: 5px;
+  }
+
+  .relationship-divider {
+    margin: 10px 0;
+  }
+
+  .relationship-description {
+    margin-bottom: 15px;
+  }
+
+  .days-section {
+    padding: 12px;
+  }
+
+  .days-number {
+    font-size: 55px;
+  }
+
+  .counter-divider {
+    margin: 12px 0;
+  }
+
+  .relationship-footer {
+    margin-top: 15px;
+  }
+
+}
+
+@media (max-height: 420px) and (orientation: landscape) {
+
+  body {
+    align-items: flex-start;
+  }
+
+  .container {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+}

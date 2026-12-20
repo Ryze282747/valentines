@@ -16,6 +16,10 @@ function openGift(e) {
       window.location.href = "tree/";
       break
 
+    case "purple-gift":
+      window.location.href = "timer/";
+      break
+
     default:
       alert("Coming soon :)");
   }
