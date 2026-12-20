@@ -3,7 +3,7 @@
 
 :root {
   --main-bg: #A32539;
-  --btn-bg: #781B29;
+  --btn-bg: #A32625;
   --text-primary: #fff;
 
   --font-heading: 'Bodoni Moda', serif;
@@ -16,14 +16,12 @@
 
 html {
   min-height: 100%;
-  background:
-    radial-gradient(
-      ellipse at 50% 42%,
-      rgba(255, 160, 180, 0.30) 0%,
-      rgba(255, 255, 255, 0.08) 40%,
-      rgba(70, 0, 18, 0.20) 100%
-    ),
-    var(--main-bg);
+  background: radial-gradient(
+    ellipse at center,
+    #AF3233 0%,
+    #A21D20 55%,
+    #8B0C0C 100%
+  );
   display: flex;
   align-items: center;
   justify-content: center;
@@ -148,11 +146,11 @@ body {
 
 .btn-open:hover,
 .btn-ignore:hover {
-  background-color: #A52B43;
+  background-color: #B83230;
   transform: translateY(-4px) scale(1.04);
   box-shadow:
-    0 6px 15px rgba(70, 0, 18, 0.25),
-    0 0 12px rgba(255, 180, 195, 0.25);
+    0 6px 15px rgba(80, 8, 8, 0.3),
+    0 0 12px rgba(255, 170, 150, 0.2);
 }
 
 /* CLICK / ACTIVE EFFECT */
@@ -160,15 +158,15 @@ body {
 .btn-open:active,
 .btn-ignore:active {
   transform: translateY(1px) scale(0.94);
-  background-color: #641321;
-  box-shadow: 0 2px 5px rgba(70, 0, 18, 0.2);
+  background-color: #791B1B;
+  box-shadow: 0 2px 5px rgba(80, 8, 8, 0.25);
 }
 
 /* KEYBOARD FOCUS */
 
 .btn-open:focus-visible,
 .btn-ignore:focus-visible {
-  outline: 2px solid #FFD0E0;
+  outline: 2px solid #FFD5C9;
   outline-offset: 4px;
 }
 

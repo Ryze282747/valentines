@@ -1,8 +1,7 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&display=swap');
 
 :root {
-  --surface: #FFFEF7;
+  --surface: #FFFDED;
   --burgundy: #920027;
   --olive: #42432D;
   --muted: #A77B7C;
@@ -34,15 +33,6 @@ body {
   position: relative;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: rgba(255, 255, 255, 0.12);
-  pointer-events: none;
-  z-index: -1;
-}
-
 /* MAIN CARD */
 
 .container {
@@ -60,6 +50,9 @@ body::before {
 
   padding: clamp(20px, 4vw, 55px);
   gap: 5px;
+
+  position: relative;
+  overflow: hidden;
 }
 
 /* CHRISTMAS MESSAGE */
@@ -74,6 +67,7 @@ body::before {
   align-items: center;
 
   position: relative;
+  isolation: isolate;
 }
 
 .message h1 {
@@ -82,6 +76,9 @@ body::before {
   line-height: 0.98;
   letter-spacing: -0.065em;
   text-transform: uppercase;
+
+  position: relative;
+  z-index: 2;
 }
 
 .message h1 span {
@@ -112,6 +109,81 @@ body::before {
   text-align: center;
   margin-top: 14px;
   white-space: nowrap;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* DECORATIVE DOTS */
+
+.message::before,
+.message::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* BURGUNDY DOTS */
+
+.message::before {
+  width: 5px;
+  height: 5px;
+  background: var(--burgundy);
+
+  top: 17%;
+  left: 8%;
+
+  box-shadow:
+    0 0 0 0.5px rgba(146, 0, 39, 0.08),
+    0 0 0 0 transparent;
+}
+
+/* OLIVE DOTS */
+
+.message::after {
+  width: 4px;
+  height: 4px;
+  background: var(--olive);
+
+  top: 69%;
+  right: 9%;
+
+  box-shadow:
+    -1px 0 0 0 rgba(66, 67, 45, 0.08);
+}
+
+/* EXTRA DECORATIVE DOTS */
+
+.message h1::before,
+.message h1::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.message h1 {
+  position: relative;
+}
+
+.message h1::before {
+  width: 4px;
+  height: 4px;
+  background: var(--olive);
+
+  top: 12%;
+  right: -7%;
+}
+
+.message h1::after {
+  width: 5px;
+  height: 5px;
+  background: var(--burgundy);
+
+  bottom: 8%;
+  left: -6%;
 }
 
 /* GIFT TREE */
@@ -183,17 +255,51 @@ body::before {
   }
 
   .merry {
-    font-size: clamp(2rem, 10vw, 4rem);
+    font-size: clamp(2.5rem, 11.5vw, 4.2rem);
   }
 
   .christmas {
-    font-size: clamp(1.8rem, 9vw, 3.6rem);
+    font-size: clamp(2.15rem, 10.5vw, 3.9rem);
   }
 
   .message p {
     font-size: clamp(6px, 1.4vw, 9px);
     letter-spacing: 0.1em;
     margin-top: 12px;
+  }
+
+  /* MOBILE DOTS */
+
+  .message::before {
+    width: 4px;
+    height: 4px;
+
+    top: 15%;
+    left: 5%;
+  }
+
+  .message::after {
+    width: 3px;
+    height: 3px;
+
+    top: 72%;
+    right: 5%;
+  }
+
+  .message h1::before {
+    width: 3px;
+    height: 3px;
+
+    top: 10%;
+    right: -5%;
+  }
+
+  .message h1::after {
+    width: 4px;
+    height: 4px;
+
+    bottom: 7%;
+    left: -5%;
   }
 
   .tree {
@@ -214,11 +320,11 @@ body::before {
   }
 
   .merry {
-    font-size: 1.9rem;
+    font-size: 2.25rem;
   }
 
   .christmas {
-    font-size: 1.65rem;
+    font-size: 1.95rem;
   }
 
   .tree {
@@ -270,6 +376,7 @@ body::before {
 }
 
 /* GIFTS */
+
 .star {
   opacity: 0;
   animation:
@@ -286,18 +393,9 @@ body::before {
   transform-origin: center;
 }
 
-.red {
-  animation-delay: 0.4s;
-}
-
-.green {
-  animation-delay: 0.4s;
-}
-
-.purple {
-  animation-delay: 0.4s;
-}
-
+.red,
+.green,
+.purple,
 .blue {
   animation-delay: 0.4s;
 }
@@ -313,7 +411,9 @@ body::before {
 }
 
 @keyframes heartbeat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
   }
 
@@ -327,6 +427,7 @@ body::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .message h1 span,
   .message p,
   .star,
