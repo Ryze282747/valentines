@@ -1,0 +1,226 @@
+:root {
+  --surface: #FFFCED;
+  --burgundy: #720D20;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+
+  background:
+    #85000d
+    url("images/background.png")
+    center / cover
+    no-repeat;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+
+  overflow: hidden;
+}
+
+/* MAIN CARD */
+
+.container {
+  position: fixed;
+
+  top: calc(50% + 30px);
+  left: 50%;
+
+  width: 975px;
+  height: 628px;
+
+  transform:
+    translate(-50%, -50%)
+    scale(var(--scale, 0.33));
+
+  transform-origin: center;
+
+  overflow: hidden;
+
+  border-radius: 52px;
+
+  background: var(--surface);
+
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+.container > * {
+  position: absolute;
+}
+
+/* PLAYLIST TITLE */
+
+.title {
+  left: 80px;
+  top: 75px;
+
+  width: 370px;
+  height: 200px;
+
+  overflow: visible;
+
+  z-index: 4;
+}
+
+.script {
+  font-family: 'Pinyon Script', cursive;
+  font-size: 150px;
+
+  fill: var(--burgundy);
+}
+
+.five-star {
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+
+  fill: #3b1a17;
+}
+
+/* SPOTIFY PLAYLIST */
+
+.spotify-container {
+  left: 77px;
+  top: 232px;
+
+  width: 417px;
+  height: 244px;
+
+  overflow: hidden;
+
+  border-radius: 9px;
+
+  z-index: 5;
+}
+
+.spotify-container iframe {
+  display: block;
+
+  width: 600px;
+  height: 352px;
+
+  border: 0;
+
+  transform: scale(0.695);
+  transform-origin: top left;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+  left: 165px;
+  top: 505px;
+
+  width: 240px;
+  height: 59px;
+
+  border: 0;
+  border-radius: 30px;
+
+  background: #701214;
+  color: var(--surface);
+
+  font: 700 26px 'Montserrat', sans-serif;
+
+  cursor: pointer;
+
+  z-index: 5;
+}
+
+.back-btn:active {
+  background: #920027;
+}
+
+/* RECORD PLAYER */
+
+.player-image {
+  left: 280px;
+  top: -111px;
+
+  width: 858px;
+  height: 868px;
+
+  object-fit: contain;
+
+  pointer-events: none;
+
+  z-index: 1;
+}
+
+/* CD PHOTO */
+
+.disc-photo {
+  left: 572px;
+  top: 97px;
+
+  width: 284px;
+  height: 284px;
+
+  object-fit: cover;
+  border-radius: 50%;
+
+  -webkit-mask:
+    radial-gradient(
+      circle,
+      transparent 46px,
+      #000 47px
+    );
+
+  mask:
+    radial-gradient(
+      circle,
+      transparent 46px,
+      #000 47px
+    );
+
+  pointer-events: none;
+
+  transform-origin: center center;
+
+  animation: spinDisc 8s linear infinite;
+
+  z-index: 2;
+}
+
+/* CD ROTATION */
+
+@keyframes spinDisc {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* CHRISTMAS LEAVES */
+
+.leaves-image {
+  left: 804px;
+  top: 35px;
+
+  width: 171px;
+
+  pointer-events: none;
+
+  z-index: 3;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .disc-photo {
+    animation: none;
+  }
+}

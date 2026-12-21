@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <svg class="title" viewBox="0 0 390 200" role="img" aria-label="Five Star Playlist">
+      <text class="script" x="5" y="121" textLength="370" lengthAdjust="spacingAndGlyphs">Playlist</text>
+      <text class="five-star" x="151" y="68" textLength="78" lengthAdjust="spacingAndGlyphs">FIVE STAR</text>
+    </svg>
+
+    <div class="spotify-container">
+      <iframe
+        src="https://open.spotify.com/embed/playlist/2aI3jV5y8Ts6LZkvsra7o0?utm_source=generator"
+        title="Christmas Spotify Playlist"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </div>
+
+    <button class="back-btn" type="button" onclick="history.back()">BACK</button>
+
+    <img src="images/player.png" class="player-image" alt="Record player">
+
+    <img src="images/cd.png" class="disc-photo" alt="Christmas CD">
+
+    <img src="images/leaves.png" class="leaves-image" alt="">
+
+  </main>
+
+  <script>
+    function fitCard() {
+      const page = document.documentElement;
+
+      const scale = Math.min(
+        page.clientWidth * 0.9 / 975,
+        page.clientHeight * 0.9 / 628,
+        1.2
+      );
+
+      page.style.setProperty('--scale', scale);
+    }
+
+    window.addEventListener('resize', fitCard);
+    window.addEventListener('orientationchange', fitCard);
+
+    fitCard();
+  </script>
+
+</body>
+</html>
