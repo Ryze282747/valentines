@@ -12,13 +12,22 @@ function openGift(e) {
   const id = e.target.id;
 
   switch (id) {
+
+    case "red-gift":
+      window.location.href = "player/";
+      break;
+
     case "green-gift":
       window.location.href = "tree/";
-      break
+      break;
 
     case "purple-gift":
       window.location.href = "timer/";
-      break
+      break;
+
+    case "blue-gift":
+      window.location.href = "letter/";
+      break;
 
     default:
       alert("Coming soon :)");

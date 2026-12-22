@@ -1,0 +1,76 @@
+@font-face {
+  font-family: "Card Mono";
+  src: url("fonts/AnonymousPro-Regular.ttf") format("truetype");
+}
+
+:root { --surface: #FFFCED; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background:
+    url("images/stars.png") center / cover no-repeat fixed,
+    radial-gradient(ellipse at center, #5b98bf 0%, #4586b3 55%, #2470a3 100%) fixed;
+  background-color: #3b80ae;
+}
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow: hidden; }
+
+/* The card is always drawn at 993 x 638, then scaled as one piece by script.js */
+.card {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 993px;
+  height: 638px;
+  transform: translate(-50%, -50%) scale(var(--scale, 1));
+}
+
+.layer { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.buttons .back { pointer-events: auto; }
+.surface { fill: var(--surface); }
+
+/* Scrollable letter */
+.letter {
+  position: absolute;
+  left: 469px;
+  top: 103px;
+  width: 440px;
+  height: 462px;
+  padding-right: 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font: 16.55px/18.1px "Card Mono", "Courier New", monospace;
+  color: #111;
+  text-align: justify;
+  scrollbar-width: thin;
+  scrollbar-color: #b98b8d transparent;
+}
+.letter p { margin-bottom: 18px; }
+.letter p:last-child { margin-bottom: 0; text-align: left; }
+
+.back { cursor: pointer; }
+.back rect { fill: #711215; }
+.back text { fill: #fff; font: bold 20px system-ui, Arial, sans-serif; text-anchor: middle; }
+.back:hover rect, .back:focus-visible rect { fill: #8f191d; }
+
+/* Animation: each piece blurs in after its own --delay */
+.js .layer { opacity: 0; }
+.js .play .layer { animation: blur-in .5s ease-out var(--delay) forwards; }
+.js .letter span { opacity: 0; }
+.js .letter span.on { opacity: 1; }
+
+@keyframes blur-in {
+  from { opacity: 0; filter: blur(14px); }
+  to   { opacity: 1; filter: blur(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .layer, .js .letter span { opacity: 1; }
+  .js .play .layer { animation: none; }
+}
