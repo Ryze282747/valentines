@@ -30,7 +30,7 @@
       </iframe>
     </div>
 
-    <button class="back-btn" type="button" onclick="history.back()">BACK</button>
+    <button class="back-btn" id="back-btn" type="button">NEXT</button>
 
     <img src="images/player.png" class="player-image" alt="Record player">
 
@@ -41,6 +41,8 @@
   </main>
 
   <script>
+
+    const backBtn = document.getElementById("back-btn");
     function fitCard() {
       const page = document.documentElement;
 
@@ -53,8 +55,13 @@
       page.style.setProperty('--scale', scale);
     }
 
+    function next() {
+      window.location.href = "../tree";
+    }
+
     window.addEventListener('resize', fitCard);
     window.addEventListener('orientationchange', fitCard);
+    backBtn.addEventListener("click", next);
 
     fitCard();
   </script>
