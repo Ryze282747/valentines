@@ -552,3 +552,116 @@ body {
   }
 
 }
+
+
+/* =========================
+   NAVIGATION BUTTONS
+========================= */
+
+.navigation-buttons {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+/* =========================
+   BACK AND NEXT BUTTONS
+========================= */
+
+.back-btn,
+.next-btn {
+  width: 132px;
+  height: 30px;
+
+  border: 1px solid var(--lavender-border);
+  border-radius: 30px;
+
+  background: var(--plum-dark);
+  color: var(--surface);
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  opacity: 0;
+
+  animation: navigationEntrance 0.45s ease-out 0.5s both;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* =========================
+   BUTTON ENTRANCE
+========================= */
+
+@keyframes navigationEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.back-btn:hover,
+.next-btn:hover {
+  background: var(--plum);
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 4px 12px rgba(87, 50, 82, 0.18);
+}
+
+.back-btn:active,
+.next-btn:active {
+  transform: scale(0.96);
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 380px) {
+
+  .navigation-buttons {
+    gap: 9px;
+    margin-top: 20px;
+  }
+
+  .back-btn,
+  .next-btn {
+    width: 115px;
+    height: 28px;
+
+    font-size: 10px;
+  }
+
+}

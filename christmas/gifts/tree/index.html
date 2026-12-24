@@ -23,9 +23,7 @@
       <!-- TOP PHOTO -->
       <div class="photo photo-1">
 
-        <img
-          src="images/photo1.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo1.jpeg" alt="Trip ni iyang">
 
         <span class="photo-label label-1">
           You're my
@@ -36,9 +34,7 @@
       <!-- MIDDLE LEFT PHOTO -->
       <div class="photo photo-2">
 
-        <img
-          src="images/photo2.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo2.jpeg" alt="Trip ni iyang">
 
         <span class="photo-label label-2">
           Christmas
@@ -49,27 +45,21 @@
       <!-- MIDDLE RIGHT PHOTO -->
       <div class="photo photo-3">
 
-        <img
-          src="images/photo3.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo3.jpeg" alt="Trip ni iyang">
 
       </div>
 
       <!-- BOTTOM LEFT PHOTO -->
       <div class="photo photo-4">
 
-        <img
-          src="images/photo4.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo4.jpeg" alt="Trip ni iyang">
 
       </div>
 
       <!-- BOTTOM CENTER PHOTO -->
       <div class="photo photo-5">
 
-        <img
-          src="images/photo5.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo5.jpeg" alt="Trip ni iyang">
 
         <!-- WISH LABEL MOVED HERE -->
         <span class="photo-label label-3">
@@ -81,24 +71,39 @@
       <!-- BOTTOM RIGHT PHOTO -->
       <div class="photo photo-6">
 
-        <img
-          src="images/photo6.jpeg"
-          alt="Trip ni iyang">
+        <img src="images/photo6.jpeg" alt="Trip ni iyang">
 
       </div>
 
     </div>
 
     <!-- BACK BUTTON -->
-    <button
-      class="back-btn"
-      type="button"
-      onclick="history.back()"
-    >
-      BACK
-    </button>
+    <!-- NAVIGATION BUTTONS -->
+    <div class="navigation-buttons">
+
+      <button class="back-btn" type="button" onclick="history.back()">
+        BACK
+      </button>
+
+      <button class="next-btn" type="button" id="next-btn">
+        NEXT
+      </button>
+
+    </div>
 
   </main>
+
+  <script>
+
+    const nextBtn = document.getElementById("next-btn");
+
+    function next() {
+      window.location.href = "../timer";
+    }
+
+    nextBtn.addEventListener("click", next);
+
+  </script>
 
 </body>
 </html>

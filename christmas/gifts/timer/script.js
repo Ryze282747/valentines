@@ -1,4 +1,6 @@
 
+const nextBtn = document.getElementById("next-btn");
+
 document.addEventListener("DOMContentLoaded", () => {
 
   // RELATIONSHIP START DATE
@@ -92,3 +94,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 });
+
+function next() {
+  window.location.href = "../letter";
+}
+
+nextBtn.addEventListener("click", next);

@@ -8,30 +8,8 @@ const gifts = [
   purpleGift, blueGift
 ];
 
-function openGift(e) {
-  const id = e.target.id;
-
-  switch (id) {
-
-    case "red-gift":
-      window.location.href = "player/";
-      break;
-
-    case "green-gift":
-      window.location.href = "tree/";
-      break;
-
-    case "purple-gift":
-      window.location.href = "timer/";
-      break;
-
-    case "blue-gift":
-      window.location.href = "letter/";
-      break;
-
-    default:
-      alert("Coming soon :)");
-  }
+function openGift() {
+  window.location.href = "player/";
 }
 
 for (let gift of gifts) {
